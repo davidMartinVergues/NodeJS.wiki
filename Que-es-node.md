@@ -18,11 +18,10 @@ Habitualmente Node se usa del lado del servidor.
 
 Aquí tenemos una petición cliente-servidor típica:  
 
-![not found!](img/img-1.png)
 ![not found](https://github.com/davidMartinVergues/NodeJS/blob/master/img/img-1.png)
 
 ## Que podemos hacer cono node
 
 Podemos construir nuestro propio servidor, aceptar peticiones y crear respuestas en forma de html, datos (json, xml, archivos) y la lógica de negocio
 
-![not found!](img/img-2.png)
+![not found!](https://github.com/davidMartinVergues/NodeJS/blob/master/img/img-2.png)
