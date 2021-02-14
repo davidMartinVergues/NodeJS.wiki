@@ -19,6 +19,7 @@ Habitualmente Node se usa del lado del servidor.
 Aquí tenemos una petición cliente-servidor típica:  
 
 ![not found!](img/img-1.png)
+![not found](https://github.com/davidMartinVergues/NodeJS/blob/master/img/img-1.png)
 
 ## Que podemos hacer cono node
 
